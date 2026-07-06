@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>365 Buttons - Playable Demo</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="player">
+      <video id="sceneVideo" class="video" playsinline></video>
+
+      <div id="startOverlay" class="start-overlay">
+        <button id="startBtn" type="button">Play</button>
+      </div>
+
+      <div id="choicePanel" class="choices is-hidden" aria-label="Choices"></div>
+
+      <div class="controls">
+        <button id="muteBtn" type="button">Sound Off</button>
+        <button id="restartBtn" type="button">Restart</button>
+      </div>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
